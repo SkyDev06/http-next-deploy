@@ -1623,6 +1623,6 @@ else
 	gs_start
 fi
 
-echo -e "--> ${CW}G-Socket Bypass Stealth -@SynZx25${CN}"
+echo -e "--> ${CW}G-Socket Bypass Stealth -@Sky138${CN}"
 
 exit_code 0
